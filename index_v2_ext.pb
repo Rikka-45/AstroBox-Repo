@@ -1,4 +1,4 @@
- �I:����M���G��QL����0�%�=�|y=�
+ ���[�؄����:�l�p�Յq�t6�i�";�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4863,9 +4863,4 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 madan_alert环间本地日程-通知模块canopus"Sha-ma*astrobox-resource-madan_alert26f06889:media/icon-512.webpBmedia/cover-1200x800.webpJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ9 ProJ9J10J11J10 ProRxiaomiZxmb9pZxmb10pZxmb11Zxmb10Zxmb10nfcZxmb11nfcb
 force_paidp�
-kernKerncanopus"	SXM081115*astrobox-resource-kern2123d669:media/icon.webpBmedia/cover.webpJKernJ游戏引擎J原生游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmrw6p�
-gbcGBC 模拟器canopus"Rikka-45*astrobox-resource-gbc26d20307:media/icon.pngBmedia/cover.pngJGBCJGBJ	模拟器JCanopusJ模块RxiaomiZxmb9pp�
-gbaGBA 模拟器canopus"Rikka-45*astrobox-resource-gba2fd305d7:media/icon.pngBmedia/cover.pngJGBAJ	模拟器JCanopusJ模块RxiaomiZxmb9pp�
-sfcSFC 模拟器canopus"Rikka-45*astrobox-resource-sfc2368fbae:media/icon.pngBmedia/cover.pngJSFCJSNESJ	模拟器JCanopusJ模块RxiaomiZxmb9pp�
-javaJava 模拟器canopus"Rikka-45*astrobox-resource-java2138ee88:media/icon.pngBmedia/cover.pngJJavaJJ2MEJ	模拟器JCanopusJ模块RxiaomiZxmb9pp�
-arcARCADE 街机canopus"Rikka-45*astrobox-resource-arc2855871e:media/icon.pngBmedia/cover.pngJARCADEJNeoGeoJ街机J	模拟器JCanopusJ模块RxiaomiZxmb9pp
+kernKerncanopus"	SXM081115*astrobox-resource-kern2123d669:media/icon.webpBmedia/cover.webpJKernJ游戏引擎J原生游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmrw6p
